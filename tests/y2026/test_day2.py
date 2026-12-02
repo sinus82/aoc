@@ -10,7 +10,7 @@ def test_part1_example_input1():
 def test_part1_example_input2():
     assert solution.solve(["vbgyor"]) == 30
 
-def test_part1_example_input1():
+def test_part1_example_input3():
     assert solution.solve(["vvvvvv"]) == 35
 
 def test_part2_example_input():
@@ -21,6 +21,15 @@ def test_part2_example_input1():
 
 def test_part2_example_input2():
     assert solution.solve2(["groovyyoyo"]) == 55
+
+def test_part2_example_input3():
+    assert solution.solve2(["o"]) == 1
+
+def test_part2_example_input4():
+    assert solution.solve2(["ov"]) == 7
+
+def test_part2_example_input5():
+    assert solution.solve2(["obbv"]) == 19
 
 def test_part1_real_input():
     input_path = Path(__file__).parents[2] / "y2026" / "day2" / "input.txt"
